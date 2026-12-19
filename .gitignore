@@ -1,0 +1,10 @@
+*.exe
+*.lib
+*.obj
+*.zip
+*.pdb
+*.ini
+*.tsv
+*.log
+.vs/
+build/

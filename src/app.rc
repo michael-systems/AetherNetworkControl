@@ -1,0 +1,46 @@
+1 24 "app.manifest"
+2 ICON "app.ico"
+3 RCDATA "dial.png"
+
+4 DIALOGEX 0, 0, 242, 139
+STYLE 0x80C800C0
+CAPTION "Network targets"
+FONT 9, "Segoe UI"
+BEGIN
+ LTEXT "Router",110,10,12,103,14
+ EDITTEXT 120,115,9,116,14,0x00800080
+ LTEXT "ISP hop",111,10,34,103,14
+ EDITTEXT 121,115,31,116,14,0x00800080
+ LTEXT "DNS",112,10,56,103,14
+ EDITTEXT 122,115,53,116,14,0x00800080
+ LTEXT "",130,10,75,222,32
+ DEFPUSHBUTTON "Save",1,94,113,65,17
+ PUSHBUTTON "Cancel",2,166,113,65,17
+END
+1 VERSIONINFO
+FILEVERSION 0,2,0,0
+PRODUCTVERSION 0,2,0,0
+FILEFLAGSMASK 0x3fL
+FILEFLAGS 0x2L
+FILEOS 0x40004L
+FILETYPE 1
+BEGIN
+ BLOCK "StringFileInfo"
+ BEGIN
+  BLOCK "040904b0"
+  BEGIN
+   VALUE "CompanyName", "Michael Systems"
+   VALUE "FileDescription", "Aether Network Control"
+   VALUE "FileVersion", "0.2.0"
+   VALUE "InternalName", "AetherNetworkControl"
+   VALUE "OriginalFilename", "AetherNetworkControl.exe"
+   VALUE "ProductName", "Aether Network Control"
+   VALUE "ProductVersion", "0.2.0"
+   VALUE "LegalCopyright", "Copyright (c) 2026 Michael Systems"
+  END
+ END
+ BLOCK "VarFileInfo"
+ BEGIN
+  VALUE "Translation", 0x409, 1200
+ END
+END
